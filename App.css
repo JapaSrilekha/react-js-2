@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.ant-layout-header {
+  background: #2874f0;
+  color: white;
+}
+
+.ant-card-meta-description p {
+  margin: 0;
+}
